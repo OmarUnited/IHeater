@@ -21,8 +21,12 @@
 1. Клонируем репозиторий Katapult:
 
 ```bash
-git clone https://github.com/Arksine/katapult
+git clone https://github.com/Arksine/katapult.git
+```
+```
 cd katapult
+```
+```
 make menuconfig
 ```
 
@@ -88,11 +92,14 @@ make
 
 Сними перемычку, держивая кнопку MODE нажми и отпусти кнопку RESET(или переподключи USB-кабель).
 
-После перезапуска плата появится как:
-
-    ls /dev/serial/by-id/*
-
-    /dev/serial/by-id/usb-katapult_stm32f042x6_XXXXXXXXXXXXXX-if00
+После перезапуска 
+```
+ls /dev/serial/by-id/*
+```
+плата появится как:
+```
+/dev/serial/by-id/usb-katapult_stm32f042x6_XXXXXXXXXXXXXX-if00
+```
 
 Если нет прав, возможны ошибки при прошивке, чтобы получить доступ выполни команду:
 ```
@@ -112,6 +119,8 @@ sudo chmod 777 /dev/serial/by-id/usb-katapult_stm32f042x6_XXXXXXXXXXXXXX-if00
 ### Компиляция прошивки
 ```
 cd klipper/
+```
+```
 make menuconfig
 ```
 
@@ -150,6 +159,8 @@ Communication interface (USB (on PA9/PA10))
 #### Скомпилируйте прошивку
 ```
 make clean
+```
+```
 make
 ```
 
@@ -168,12 +179,14 @@ make
 - Подключите iHeater к хосту в режиме программирования (удерживая кнопку Mode при подключении или дважды нажав RESET).
 
 - Выполните поиск 
-
-        ls /dev/serial/by-id/
-
+    ```
+    ls /dev/serial/by-id/
+    ```
     Результат должен выглядеть так:
 
-        usb-katapult_stm32f042x6_0C0018000D53304347373020-if00
+    ```
+    usb-katapult_stm32f042x6_0C0018000D53304347373020-if00
+    ```
 
     - При необходимости установите flashtool
 
@@ -202,9 +215,9 @@ make
         Flash Success
 
 - Проверьте: 
-        
-            ls /dev/serial/by-id/
-
+    ```        
+    ls /dev/serial/by-id/
+    ```
     Результат должен выглядеть так:
 
         usb-Klipper_stm32f042x6_0C0018000D53304347373020-if00
