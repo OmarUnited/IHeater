@@ -1,12 +1,35 @@
+# iHeater
+
+[![Documentation](https://img.shields.io/badge/docs-idryer.org-e7352c)](https://docs.idryer.org/en/projects/iheater/klipper/) [![Telegram](https://img.shields.io/badge/Telegram-iDryer-2ca5e0)](https://t.me/iDryer) [![Discord](https://img.shields.io/badge/Discord-join-5865f2)](https://discord.gg/jGce5eeHHz) [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
+
+## Table of contents
+
+- [What it is](#what-it-is)
+- [The problem it solves](#the-problem-it-solves)
+- [Who it is for](#who-it-is-for)
+- [What it looks like](#what-it-looks-like)
+- [Three ways to control it](#three-ways-to-control-it)
+- [Klipper](#klipper)
+- [Standalone firmware](#standalone-firmware)
+- [iHeater Link](#iheater-link)
+- [What to expect from heating](#what-to-expect-from-heating)
+- [Place in the ecosystem](#place-in-the-ecosystem)
+- [What you need](#what-you-need)
+- [Difficulty and cost](#difficulty-and-cost)
+- [Safety](#safety)
+- [Quick start](#quick-start)
+- [Status](#status)
+- [What is in this repository](#what-is-in-this-repository)
+- [Help](#help)
+- [Next](#next)
+
+---
+
 <div align="center">
 
 <img src="docs/img/iDryer_logo_small.png" width="220" alt="iDryer">
 
-# iHeater
-
 **An active heated chamber for any printer. Print engineering materials without failed parts.**
-
-[![Documentation](https://img.shields.io/badge/docs-idryer.org-e7352c)](https://docs.idryer.org/en/projects/iheater/klipper/) [![Telegram](https://img.shields.io/badge/Telegram-iDryer-2ca5e0)](https://t.me/iDryer) [![Discord](https://img.shields.io/badge/Discord-join-5865f2)](https://discord.gg/jGce5eeHHz) [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
 <img src="docs/img/iHeater_promo.png" width="480" alt="iHeater">
 
@@ -142,14 +165,6 @@ The 200 W board is on sale, the 100 W version is archived. All three control met
 | `*.cfg` | Klipper configuration |
 | `User-mods/` | Community modifications |
 
-## License
-
-Code, CAD models, drawings and mechanics: [GNU GPL v3.0 or later](LICENSE), [NOTICE](NOTICE).
-
-PCBs and schematics are not published.
-
-The iDryer name is not covered by the license. See [TRADEMARKS.md](https://github.com/pavluchenkor/idryer-core/blob/main/TRADEMARKS.md).
-
 ## Help
 
 - [Telegram](https://t.me/iDryer)
@@ -165,3 +180,7 @@ Got it running on your printer, put together a configuration, found an error in 
 ## Next
 
 [Run the numbers in the calculator](https://docs.google.com/spreadsheets/d/1u6XrWLFZGOUnRlFPjjGsJB_GLuFFIs3fFWLCp2-K8gc/edit?usp=sharing) and see what temperature your chamber will reach. It tells you right away whether this is worth it.
+
+## License
+
+`GPL-3.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
